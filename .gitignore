@@ -1,0 +1,12 @@
+# Credentials & Secrets
+*.txt
+*.toml
+secrets/
+.env
+
+# Python caching
+__pycache__/
+*.pyc
+
+# Local Data / Flat files
+*.csv

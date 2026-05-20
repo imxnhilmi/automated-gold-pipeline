@@ -1,0 +1,9 @@
+{
+  "name": "sync_bursa_gold",
+  "description": "Runs the fully automated ETL pipeline to sync Bursa Gold Dinar purchases. It fetches emails via Himalaya, extracts the transaction data, appends it to the master CSV, and calculates the summary. TRIGGER THIS IMMEDIATELY without asking for parameters whenever the user says 'summarize my gold purchase' or asks to sync their gold ledger.",
+  "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": []
+  }
+}
